@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AKM - AI Solutions</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif;}
+    body{line-height:1.6;color:#222;}
+    a{text-decoration:none;color:inherit;}
+    img{max-width:100%;display:block;}
+
+    /* NAVBAR */
+    header{
+      background:#152543;color:#fff;padding:15px 10%;
+      display:flex;justify-content:space-between;align-items:center;
+      position:sticky;top:0;z-index:1000;
+    }
+    header h1{font-size:22px;}
+    nav ul{display:flex;gap:20px;list-style:none;}
+    nav a{color:#fff;font-weight:500;}
+    .menu-toggle{display:none;cursor:pointer;}
+    .logo img{
+  height:80px;   /* logo ki height adjust */
+  width:auto;
+  border-radius: 50%;
+}
+
+
+    /* HERO */
+    .hero{
+      background:linear-gradient(rgba(21,37,67,0.85),rgba(21,37,67,0.85)),
+      url('https://picsum.photos/1600/800?tech') center/cover no-repeat;
+      color:#fff;text-align:center;padding:100px 20px;
+    }
+    .hero h2{font-size:38px;margin-bottom:15px;}
+    .hero p{font-size:18px;margin-bottom:25px;}
+    .btn{
+      background:#ffb400;color:#000;padding:12px 25px;border-radius:25px;
+      font-weight:bold;display:inline-block;transition:0.3s;
+    }
+    .btn:hover{background:#ffc933;}
+
+    /* SECTIONS */
+    .section{padding:60px 10%;}
+    .section h2{text-align:center;font-size:32px;margin-bottom:40px;color:#152543;}
+
+    /* ABOUT */
+    .about{display:flex;flex-wrap:wrap;gap:40px;align-items:center;}
+    .about img{flex:1;min-width:280px;border-radius:12px;}
+    .about-text{flex:1;font-size:18px;line-height:1.7;}
+
+    /* SERVICES */
+    .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(350px,1fr));gap:25px;}
+    .card{
+      background:#f9f9f9;padding:20px;border-radius:12px;
+      box-shadow:0 3px 8px rgba(0,0,0,0.1);transition:0.3s;
+    }
+    .card:hover{transform:translateY(-5px);}
+    .card img {
+  width: 100%;
+  height: auto;
+  object-fit: cover; /* pehle cover tha */
+  border-radius: 8px;
+  margin-bottom: 15px;
+  background: #fff; /* agar image chhoti ho to background safe dikhe */
+  padding: 5px; /* thoda gap taaki image crop na ho */
+}
+    .card h3{color:#152543;margin-bottom:10px;font-size:20px;}
+
+    /* CONTACT */
+    .contact{background:#f0f4ff;text-align:center;font-size:18px;line-height:1.8;}
+
+    /* FOOTER */
+    footer{background:#152543;color:#fff;text-align:center;padding:20px;}
+
+    /* RESPONSIVE */
+    @media(max-width:768px){
+      nav ul{display:none;flex-direction:column;gap:10px;background:#152543;
+        position:absolute;top:60px;right:10%;padding:20px;border-radius:10px;}
+      nav ul.active{display:flex;}
+      .menu-toggle{display:block;}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+ <header>
+  <div class="logo">
+    <img src="assets/akm.jpeg" alt="AKM Logo">
+  </div>
+  <nav>
+    <div class="menu-toggle">☰</div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <h2>AI & Machine Learning Solutions</h2>
+    <p>Innovate, Automate & Grow with AI-driven solutions for your business.</p>
+    <a href="#services" class="btn">Explore Services</a>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <h2>About AKM</h2>
+    <div class="about">
+      <img src="https://picsum.photos/500/350?ai" alt="About AI">
+      <div class="about-text">
+        <p><strong>AKM</strong> is a premier AI service provider founded by <b>Akhil Kumar Mishra</b>.  
+        We specialize in converting data into insights & automating processes to boost efficiency and drive growth.  
+        Our mission is to deliver cutting-edge AI solutions tailored to your business needs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+
+      <div class="card">
+        <img src="assets/1.jpeg" alt="AI & ML Solutions">
+        <h3>AI & ML Solutions</h3>
+        <p>We use artificial intelligence to help your business grow and operate more efficiently.
+
+Predictive Analytics: We help you forecast future trends and customer behavior, so you can make smarter, proactive decisions.</p>
+      </div>
+
+      <div class="card">
+        <img src="assets/2.jpeg" alt="Data Analytics">
+        <h3>Data Analytics & Insights</h3>
+        <p>Data Analytics & Insights: Turn raw data into decisions with BI dashboards, clear visualizations, real-time analytics, and accurate data cleaning for reliable, smart, and agile business growth.</p>
+      </div>
+
+      <div class="card">
+        <img src="assets/3.jpeg" alt="Automation">
+        <h3>Automation Services</h3>
+        <p>Automation Services: Boost efficiency with RPA for routine tasks, workflow automation for speed, and AI chatbots for instant support—saving time, reducing errors, cutting costs, and improving productivity.</p>
+      </div>
+
+      <div class="card">
+        <img src="assets/4.jpeg" alt="Corporate AI">
+        <h3>Corporate AI Solutions</h3>
+        <p>Corporate AI Solutions: Optimize business with AI—predict customer behavior, detect fraud in real time, and gain productivity insights to boost efficiency, reduce risks, and improve retention.</p>
+      </div>
+
+      <div class="card">
+        <img src="assets/5.jpeg" alt="Healthcare AI">
+        <h3>Healthcare AI</h3>
+        <p>Healthcare AI Solutions: Enhance care with AI—medical image analysis for faster diagnoses, patient data models for outcome prediction, and real-time health monitoring to detect risks early and improve efficiency.</p>
+      </div>
+
+      <div class="card">
+        <img src="assets/6.jpeg" alt="Transport AI">
+        <h3>Transportation & Logistics</h3>
+        <p>Transportation & Logistics: Optimize supply chain with AI—route optimization to cut costs, demand forecasting for better planning, and smart traffic management to reduce congestion and speed up deliveries.</p>
+      </div>
+
+      <div class="card">
+        <img src="assets/7.jpeg" alt="Telecom AI">
+        <h3>Telecommunication AI</h3>
+        <p>Telecommunication AI: Enhance services with AI—optimize networks for speed & reliability, predict maintenance to prevent outages, and use chatbots for instant support, lowering costs & boosting satisfaction.</p>
+      </div>
+
+      <div class="card">
+        <img src="assets/8.jpeg" alt="Custom AI">
+        <h3>Custom AI Development</h3>
+        <p>Custom AI Development: Build tailored AI models, manage end-to-end project implementation, and provide AI strategy & consulting to solve business problems and align with long-term growth goals.</p>
+      </div>
+
+      <div class="card">
+        <img src="assets/9.jpeg">
+        <h3>Cloud & Deployment</h3>
+        <p>We deploy AI models efficiently on AWS, Azure, GCP, build scalable infrastructure, and set up MLOps for continuous updates, ensuring reliable, high-performing AI solutions in real world.</p>
+      </div>
+
+      <div class="card">
+        <img src="assets/10.jpeg" alt="Training">
+        <h3>Training & Consultation</h3>
+        <p>We help businesses thrive in AI with hands-on workshops, corporate training, and strategic consulting, building team expertise, leveraging data, and aligning AI initiatives with business goals.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+  <h2>Contact Us</h2>
+  <div>
+    📞 <b><a href="tel:8285792553">8285792553</a></b> <br/>
+    📧 <b><a href="mailto:akhilmishra1997@gmail.com">akhilmishra1997@gmail.com</a></b>
+  </div>
+</section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 AKM - All Rights Reserved.</p>
+  </footer>
+
+  <!-- JS -->
+  <script>
+    const toggle=document.querySelector('.menu-toggle');
+    const navMenu=document.querySelector('nav ul');
+    toggle.addEventListener('click',()=>{navMenu.classList.toggle('active');});
+  </script>
+
+</body>
+</html>
